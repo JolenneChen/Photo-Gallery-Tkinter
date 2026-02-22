@@ -30,7 +30,7 @@ class ImageGallery:
         self.prev_button.grid(row=0,column=0,padx=10)
 
         self.next_button = ttk.Button(button_frame,text="Next",command=self.show_next)
-        self.next_button.grid(row=0,column=2,padx=10)
+        self.next_button.grid(row=0,column=1,padx=10)
 
         self.close_button = ttk.Button(button_frame,text="Close",command=root.quit)
         self.close_button.grid(row=0,column=2,padx=10)
